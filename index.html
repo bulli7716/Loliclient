@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="LoliClient ile Minecraft profillerini tek yerden yönet, performans odaklı yapıyla daha akıcı bir deneyime geç."
+    />
+    <meta name="theme-color" content="#090611" />
+    <title>LoliClient — Oyunun Daha Akıcı Hali</title>
+    <link rel="icon" type="image/png" href="assets/loliclient-logo.png" />
+    <link rel="preload" as="image" href="assets/crystal-horizon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+
+    <div class="page-ambient" aria-hidden="true">
+      <span class="ambient ambient-one"></span>
+      <span class="ambient ambient-two"></span>
+      <span class="noise"></span>
+    </div>
+
+    <header class="site-header" data-header>
+      <nav class="nav-shell" aria-label="Ana menü">
+        <a class="brand" href="#top" aria-label="LoliClient ana sayfa">
+          <img src="assets/loliclient-logo.png" alt="" width="44" height="44" />
+          <span>LOLICLIENT</span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#performance">Performans</a>
+          <a href="#versions">Sürümler</a>
+          <a href="#experience">Deneyim</a>
+        </div>
+
+        <a
+          class="nav-action package-link"
+          href="../installer/loliclient-installer-1.21.5.exe"
+          download="loliclient-installer-1.21.5.exe"
+          aria-label="LoliClient Windows kurulum paketini al"
+        >
+          <span class="windows-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          Windows'ta Başla
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              LoliClient 1.21.5 şimdi hazır
+            </div>
+
+            <h1>
+              Oyunu aç.<br />
+              <span>Akışı hisset.</span>
+            </h1>
+
+            <p class="hero-lead">
+              Minecraft deneyimini dağıtan kalabalığı geride bırak. Profillerin, sürümlerin ve
+              performans odaklı araçların tek, hızlı ve karakterli bir yerde.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                class="primary-action package-link"
+                href="../installer/loliclient-installer-1.21.5.exe"
+                download="loliclient-installer-1.21.5.exe"
+              >
+                <span class="windows-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                Windows'ta Başla
+              </a>
+              <a class="quiet-action" href="#performance">Neyi değiştirdiğini gör</a>
+            </div>
+
+            <div class="package-meta" aria-label="Paket bilgileri">
+              <span>Windows 10 / 11</span>
+              <span>64-bit</span>
+              <span>961 MB</span>
+            </div>
+          </div>
+
+          <div class="hero-product reveal" data-tilt>
+            <div class="product-glow" aria-hidden="true"></div>
+            <div class="app-window">
+              <div class="window-bar">
+                <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                <span>FPS Lab</span>
+                <div class="window-status"><i></i> Aynı ayarlar</div>
+              </div>
+
+              <div class="fps-board" aria-label="Temsili FPS karşılaştırması">
+                <div class="fps-board-heading">
+                  <div>
+                    <span>Örnek performans görünümü</span>
+                    <strong>Rakip değişir. Akış sabit.</strong>
+                  </div>
+                  <span class="sample-badge">Temsili</span>
+                </div>
+
+                <p class="visually-hidden">
+                  Temsili değerler: Dawn 20 FPS, OneClient 100 FPS, Lunar 120 FPS, Badlion 110 FPS
+                  ve LoliClient sırasıyla 200, 300, 250 ve 500 FPS.
+                </p>
+
+                <div class="fps-showdown" aria-hidden="true">
+                  <div class="rival-viewport">
+                    <article class="rival-slide" style="--slot: 0">
+                      <strong class="showdown-fps"><span>20</span><small>FPS</small></strong>
+                      <div class="showdown-card">
+                        <span class="showdown-logo showdown-logo-wide">
+                          <img src="assets/client-dawn.svg" alt="" />
+                        </span>
+                        <span><b>Dawn</b><small>İstemci</small></span>
+                      </div>
+                    </article>
+
+                    <article class="rival-slide" style="--slot: 1">
+                      <strong class="showdown-fps"><span>100</span><small>FPS</small></strong>
+                      <div class="showdown-card">
+                        <span class="showdown-logo">
+                          <img src="assets/client-oneclient.svg" alt="" />
+                        </span>
+                        <span><b>OneClient</b><small>İstemci</small></span>
+                      </div>
+                    </article>
+
+                    <article class="rival-slide" style="--slot: 2">
+                      <strong class="showdown-fps"><span>120</span><small>FPS</small></strong>
+                      <div class="showdown-card">
+                        <span class="showdown-logo">
+                          <img src="assets/client-lunar.png" alt="" />
+                        </span>
+                        <span><b>Lunar</b><small>İstemci</small></span>
+                      </div>
+                    </article>
+
+                    <article class="rival-slide" style="--slot: 3">
+                      <strong class="showdown-fps"><span>110</span><small>FPS</small></strong>
+                      <div class="showdown-card">
+                        <span class="showdown-logo">
+                          <img src="assets/client-badlion.png" alt="" />
+                        </span>
+                        <span><b>Badlion</b><small>İstemci</small></span>
+                      </div>
+                    </article>
+                  </div>
+
+                  <div class="showdown-vs"><span>VS</span></div>
+
+                  <article class="loliclient-anchor">
+                    <strong class="showdown-fps loli-fps-cycle">
+                      <span class="loli-number-viewport">
+                        <span class="loli-number" style="--value-slot: 0">200</span>
+                        <span class="loli-number" style="--value-slot: 1">300</span>
+                        <span class="loli-number" style="--value-slot: 2">250</span>
+                        <span class="loli-number" style="--value-slot: 3">500</span>
+                      </span>
+                      <small>FPS</small>
+                    </strong>
+                    <div class="showdown-card">
+                      <span class="showdown-logo">
+                        <img src="assets/loliclient-logo.png" alt="" />
+                      </span>
+                      <span><b>LoliClient</b><small>Performans modu</small></span>
+                    </div>
+                    <span class="winner-line"></span>
+                  </article>
+                </div>
+
+                <div class="cycle-status" aria-hidden="true">
+                  <span>Dawn</span><i></i><span>OneClient</span><i></i><span>Lunar</span><i></i><span>Badlion</span>
+                </div>
+
+                <p class="fps-disclaimer">
+                  Temsili karşılaştırmadır; gerçek FPS donanıma, sürüme ve oyun ayarlarına göre değişir.
+                  Marka logoları ilgili sahiplerine aittir.
+                </p>
+              </div>
+            </div>
+
+            <div class="product-chip chip-versions">
+              <span class="chip-icon stack-icon" aria-hidden="true"></span>
+              <span><b>10 sürüm</b><small>Tek deneyim</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-proof reveal" aria-label="Öne çıkan özellikler">
+          <span><i>01</i> Hızlı profil geçişi</span>
+          <span><i>02</i> Performans odaklı kurulum</span>
+          <span><i>03</i> Tek merkezden yönetim</span>
+          <span><i>04</i> LoliClient görünümü</span>
+        </div>
+      </section>
+
+      <section class="performance section-shell" id="performance">
+        <div class="section-heading reveal">
+          <span class="section-kicker">PERFORMANS / AKICILIK</span>
+          <h2>FPS Boost.<br /><span>Fazlalık değil, oyun.</span></h2>
+          <p>
+            LoliClient, oyuna ulaşan yolu sade tutar ve performans odaklı bileşenleri aynı yapıda
+            buluşturur. Daha temiz bir başlangıç, daha akıcı his ve oyuna ayrılan daha fazla alan.
+          </p>
+        </div>
+
+        <div class="performance-grid">
+          <article class="performance-visual reveal" aria-label="Performans odağı gösterimi">
+            <div class="visual-topline">
+              <span>LOLICLIENT PERFORMANCE</span>
+              <span class="live-label"><i></i> ACTIVE</span>
+            </div>
+            <div class="fps-word" aria-hidden="true">FPS</div>
+            <div class="flow-lines" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="visual-bottom">
+              <span>BOOST</span>
+              <p>Akıcılık odağı açık</p>
+            </div>
+          </article>
+
+          <div class="performance-points">
+            <article class="point-card reveal">
+              <div class="point-number">A</div>
+              <div>
+                <h3>Daha temiz başlangıç</h3>
+                <p>Profil, sürüm ve oyun akışı aynı merkezde; gereksiz dolaşma yok.</p>
+              </div>
+            </article>
+            <article class="point-card reveal">
+              <div class="point-number">B</div>
+              <div>
+                <h3>Oyun odaklı yapı</h3>
+                <p>Performans araçları, görsel ayarlar ve profiller birbiriyle uyumlu çalışır.</p>
+              </div>
+            </article>
+            <article class="point-card reveal">
+              <div class="point-number">C</div>
+              <div>
+                <h3>Hafif arayüz</h3>
+                <p>Hızlı tepki veren ekranlar oyuna geçişi kesintisiz tutar.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="performance-note reveal">
+          FPS kazanımı; bilgisayar donanımı, Minecraft sürümü, shader, kaynak paketi ve kullanılan
+          modlara göre değişebilir.
+        </p>
+      </section>
+
+      <section class="versions" id="versions">
+        <div class="section-shell">
+          <div class="versions-heading reveal">
+            <span class="section-kicker">TEK KİMLİK / ÇOK SÜRÜM</span>
+            <h2>Sürüm değişir.<br /><span>Hissin değişmez.</span></h2>
+            <p>
+              Eski PvP dünyalarından en yeni maceralara kadar LoliClient görünümü ve yönetim akışı
+              seninle kalır.
+            </p>
+          </div>
+
+          <div class="version-track reveal" aria-label="Desteklenen tema sürümleri">
+            <span class="version-pill featured">1.21.5</span>
+            <span class="version-pill">1.8.9</span>
+            <span class="version-pill">1.21.1</span>
+            <span class="version-pill">1.21.4</span>
+            <span class="version-pill">1.21.8</span>
+            <span class="version-pill">1.21.10</span>
+            <span class="version-pill">1.21.11</span>
+            <span class="version-pill">26.1</span>
+            <span class="version-pill">26.2</span>
+            <span class="version-pill">26.3</span>
+          </div>
+
+          <div class="version-showcase reveal">
+            <div class="showcase-copy">
+              <span class="micro-label">PROFİL HAFIZASI</span>
+              <h3>Kur, seç, kaldığın yerden devam et.</h3>
+              <p>
+                Var olan profiller korunur. Yeni profiller aynı LoliClient düzenine katılır. Sürüm
+                değiştirirken alıştığın merkez hep aynı kalır.
+              </p>
+              <ul>
+                <li>Fabric profil desteği</li>
+                <li>Sürüm uyumlu tema paketleri</li>
+                <li>Tek merkezden profil yönetimi</li>
+              </ul>
+            </div>
+            <div class="showcase-screen" aria-hidden="true">
+              <div class="mini-sidebar">
+                <div class="mini-brand"></div>
+                <i class="active"></i><i></i><i></i><i></i>
+              </div>
+              <div class="mini-content">
+                <div class="mini-title"></div>
+                <div class="mini-subtitle"></div>
+                <div class="mini-cards"><i></i><i></i><i></i></div>
+                <div class="mini-button"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience section-shell" id="experience">
+        <div class="section-heading compact reveal">
+          <span class="section-kicker">LOLICLIENT DENEYİMİ</span>
+          <h2>Araya girmez.<br /><span>Sana uyum sağlar.</span></h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide reveal">
+            <div class="bento-copy">
+              <span class="micro-label">ANA MERKEZ</span>
+              <h3>Bir bakışta hazır.</h3>
+              <p>Son profiller, seçili sürüm ve önemli kısayollar tam beklediğin yerde.</p>
+            </div>
+            <div class="bento-orbit" aria-hidden="true">
+              <span class="orbit orbit-one"></span>
+              <span class="orbit orbit-two"></span>
+              <img src="assets/loliclient-logo.png" alt="" width="150" height="150" />
+            </div>
+          </article>
+
+          <article class="bento-card bento-tone reveal">
+            <span class="micro-label">GÖRÜNÜM</span>
+            <h3>Karanlıkta güçlü.<br />Aydınlıkta net.</h3>
+            <div class="theme-switch" aria-hidden="true">
+              <span class="dark-choice">Gece</span>
+              <i></i>
+              <span>Gündüz</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-fast reveal">
+            <span class="micro-label">HIZLI AKIŞ</span>
+            <h3>Az adım.<br />Daha çok oyun.</h3>
+            <div class="speed-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+          </article>
+
+          <article class="bento-card bento-full reveal">
+            <div>
+              <span class="micro-label">HAZIR PAKET</span>
+              <h3>Başlamak için gerekenler tek yerde.</h3>
+            </div>
+            <div class="package-checks">
+              <span><i>✓</i> LoliClient uygulaması</span>
+              <span><i>✓</i> Sürüm tema paketleri</span>
+              <span><i>✓</i> Gerekli bağımlılıklar</span>
+              <span><i>✓</i> Güvenli kaldırıcı</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <div class="final-backdrop" aria-hidden="true"></div>
+        <div class="final-content reveal">
+          <img src="assets/loliclient-logo.png" alt="" width="86" height="86" />
+          <span class="section-kicker">SIRADAKİ DÜNYA HAZIR</span>
+          <h2>Oyuna dönmenin<br /><span>daha iyi bir yolu var.</span></h2>
+          <p>Tek kurulum. Tek merkez. Sana ait Minecraft deneyimi.</p>
+          <a
+            class="primary-action package-link"
+            href="../installer/loliclient-installer-1.21.5.exe"
+            download="loliclient-installer-1.21.5.exe"
+          >
+            <span class="windows-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            Windows'ta Başla
+          </a>
+          <small>Windows 10/11 · 64-bit · LoliClient 1.21.5</small>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <a class="brand footer-brand" href="#top">
+          <img src="assets/loliclient-logo.png" alt="" width="38" height="38" />
+          <span>LOLICLIENT</span>
+        </a>
+        <p>LoliClient bağımsız bir projedir; Mojang Studios veya Microsoft ile bağlantılı değildir.</p>
+        <span>© <span data-year></span> LoliClient</span>
+      </div>
+    </footer>
+
+    <div class="package-toast" role="status" aria-live="polite" data-toast>
+      <img src="assets/loliclient-logo.png" alt="" width="32" height="32" />
+      <span><b>Paket hazırlanıyor</b><small>LoliClient birazdan seninle.</small></span>
+    </div>
+  </body>
+</html>
+
