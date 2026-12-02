@@ -4,8 +4,11 @@ Hızlı, bağımlılıksız ve tamamen statik LoliClient tanıtım sayfası.
 
 ## Yerel kullanım
 
-Proje kökünü statik bir sunucuyla açın ve `/WebSite/` yoluna gidin. Paket butonları
-`../installer/loliclient-installer-1.21.5.exe` dosyasını hedefler.
+Proje kökünü statik bir sunucuyla açın ve `/WebSite/` yoluna gidin.
+
+İndirme düğmeleri GitHub Releases üzerindeki
+`v1.21.5/loliclient-installer-1.21.5.exe` paketini hedefler. Büyük kurulum
+dosyası web dağıtımına dahil edilmez; Release varlığı olarak sunulur.
 
 ## Dosyalar
 
